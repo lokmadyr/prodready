@@ -1,0 +1,21 @@
+{
+  "name": "prodready",
+  "owner": {
+    "name": "lokmadyr",
+    "url": "https://github.com/lokmadyr"
+  },
+  "metadata": {
+    "description": "A complete AI development department: 22 specialist agents + an orchestration skill that take high-load services from idea to production. Evidence-based acceptance, production-safe by default, stack-agnostic.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "prodready",
+      "source": "./plugins/prodready",
+      "description": "A complete AI development department: 22 specialist agents + an orchestration skill that take high-load services from idea to production. Evidence-based acceptance, production-safe by default, stack-agnostic.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "development"
+    }
+  ]
+}

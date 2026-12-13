@@ -1,0 +1,9 @@
+{
+  "name": "prodready",
+  "version": "1.0.0",
+  "description": "A complete AI development department: 22 specialist agents + an orchestration skill that take high-load services from idea to production. Evidence-based acceptance, production-safe by default, stack-agnostic.",
+  "author": {
+    "name": "lokmadyr"
+  },
+  "license": "MIT"
+}
